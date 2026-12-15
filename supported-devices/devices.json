@@ -1723,7 +1723,8 @@
                 "device": [
                     "HP Chromebox Enterprise G4"
                 ],
-                "boardname": "GLADIOS"
+                "boardname": "GLADIOS",
+                "wpMethod": "<a href=\"https://docs.mrchromebox.tech/docs/firmware/wp/disabling.html\" title=\"Firmware Write Protect\">CR50 (SuzyQ)</a>, <a href=\"/images/wp/gladios_wp_jumper.jpg\" class=\"internal\" title=\"gladios_wp_jumper.jpg\" target=\"_blank\">jumper</a>"
             },
             {
                 "device": [
