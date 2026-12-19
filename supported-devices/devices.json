@@ -303,7 +303,8 @@
                 "device": [
                     "Samsung Chromebook 2 (XE500C12)"
                 ],
-                "boardname": "WINKY"
+                "boardname": "WINKY",
+                "wpMethod": "<a href=\"/images/wp/winky_wp_screw.jpg\" class=\"internal\" title=\"winky_wp_screw.jpg\" target=\"_blank\">screw</a>"
             }
         ]
     },
