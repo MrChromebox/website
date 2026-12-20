@@ -1,6 +1,63 @@
 # Latest Updates
 
 
+## MrChromebox-2612.0 Release
+
+(2026.12.20)
+
+This is another big one :)
+
+### Highlights
+
+- coreboot rebased on tag 26.12
+- edk2 rebased on tag edk2-stable202611
+
+### coreboot Improvements and Fixes
+
+- Enabled TPM 2.0 / measured boot in the UEFI payload on CR50/Ti50 devices
+- Tigerlake (Volteer) devices now initialize the display before the OS loads
+- Switched Comet Lake Chromeboxes (Puff) from libgfxinit to FSP GOP for display init
+- Added a setup option for USB-C DisplayPort detection
+- fizz: added a setup option to disable CLKREQ on the M.2 WiFi slot, for add-in cards that leave the pin floating
+- Fixed early power-off hanging when the EC rejects a cold AP-off request (APL)
+- Wait for the EC to publish lid/switch state after a RO->RW jump, so an open lid is not treated as closed
+- brya: lid-open now wakes the machine from S3
+- Haswell/Broadwell: keep the display power well enabled so HDMI audio works with libgfxinit
+- voema: fixed duplicate display ACPI objects that broke the Windows touchpad and touchscreen
+- screebo: disabled SD-card RTD3, which caused long s2idle resumes
+- lindar: added tablet-mode controls for the Lilipup convertible
+- pirika: publish the RT5650 speaker topology for the Palutena variant under Windows
+
+### libgfxinit
+
+- Skylake: keep the firmware CDCLK across the Linux handoff, fixing high-resolution panels such as Chell
+- Haswell: skip DP AUX on disconnected ports, avoiding long probe timeouts
+- Braswell: assign port D to pipe C and related HDMI/clock fixes
+
+### edk2 Payload
+
+- Drive a Google CR50 or Ti50 from the coreboot table, so the payload TPM works on those devices
+- Faster PS/2 keyboard init and battery-status probe at boot
+- Hide boot hints when the timeout is zero
+- Treat network boot paths as external devices
+- Show the firmware date in ISO format
+- Fixed a PXE ICMP buffer overflow (CVE-2026-97631)
+- Updated the EFI filesystem drivers (EfiFs / ntfs-3g)
+- PCI aperture and MMIO map fixes
+
+### ECRW Firmware improvements
+
+- Charge-limit: clear the latched 0 mA override when AC is removed, so plugging back in below the min limit charges again
+- Update the AC-present memmap bit when the jack changes
+- brya: precharge a connected pack whose gauge is not answering, so a pack in ship mode or run flat can wake and the machine can boot
+- brya: initialize the keyboard backlight earlier, and return a placeholder motion-sense info record for inactive slots
+- boxy / batteryless Dedede boards: use the other Type-C port when power is below the boot threshold, and avoid a HardReset brownout after EC sysjump
+
+### RW_LEGACY Payload updates
+
+- edk2 RW_LEGACY payloads were rebuilt from the 2612 branch for all supported platforms
+
+
 ## RW_LEGACY support for Cometlake Chromebooks Added
 
 (2026.10.28)
