@@ -15,6 +15,7 @@ This is another big one :)
 ### coreboot Improvements and Fixes
 
 - Enabled TPM 2.0 / measured boot in the UEFI payload on CR50/Ti50 devices
+  - This does not make the GSC a Windows-compatible TPM; that is a GSC firmware limitation that cannot be worked around in coreboot/edk2
 - Tigerlake (Volteer) devices now initialize the display before the OS loads
 - Switched Comet Lake Chromeboxes (Puff) from libgfxinit to FSP GOP for display init
 - Added a setup option for USB-C DisplayPort detection
