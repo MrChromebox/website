@@ -38,7 +38,9 @@ The best resource for OS compatibility is the [chrultrabook Supported Devices Pa
 
 ## Device Listing
 
-Supported devices are listed in the table below, grouped by platform/family, roughly in chronological order. To reiterate, support is determined entirely and exclusively by the device's ChromeOS HWID/board name. Device names are just for reference, and may be incomplete as many models/sub-models may use the same HWID/board name.
+Supported devices are listed in the table below, grouped by platform/family, roughly in chronological order. Apollolake and newer Intel platforms, and all AMD platforms, also list the baseboard (`coral`, `octopus`, `brya`, `nissa`, `kahlee/grunt`, and so on). To reiterate, support is determined entirely and exclusively by the device's ChromeOS HWID/board name. Device names are just for reference, and may be incomplete as many models/sub-models may use the same HWID/board name.
+
+When a board uses a Full ROM image whose filename does not match the board name, the image name is shown under the HWID as `fw image:`. For example, `PUJJOTEEN` uses the `pujjo` image. The Firmware Utility Script selects the correct image automatically.
 
 Please don't ask if your HP Chromebook 14b-ca0023dx (eg) is supported. Figure out the Board Name and then locate it in the table. If it's not listed, it's not supported (in which case you are encouraged to email me so I can add support for it).
 

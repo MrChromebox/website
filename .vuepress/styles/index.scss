@@ -89,3 +89,16 @@ body {
 div.theme-default-content:not(.custom), footer.page-meta:not(.custom), nav.page-nav:not(.custom) {
   max-width: 1800px;
 }
+
+.deviceTable .fwImage {
+  display: block;
+  font-size: 12px;
+  opacity: 0.8;
+  margin-top: 0.35em;
+}
+
+.deviceTable .baseboardHead th {
+  text-align: left;
+  font-weight: 600;
+  padding-top: 0.6em;
+}

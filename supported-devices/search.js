@@ -12,6 +12,14 @@
         return;
     }
 
+    function deviceMatches(device, keyword) {
+        if (device.device.some(e => e.toLowerCase().includes(keyword))) return true;
+        if ((device.boardname || "").toLowerCase().includes(keyword)) return true;
+        if ((device.baseboard || "").toLowerCase().includes(keyword)) return true;
+        if ((device.image || "").toLowerCase().includes(keyword)) return true;
+        return false;
+    }
+
     function search(keyword) {
         keyword = keyword.toLowerCase().trim();
         let dv = JSON.parse(JSON.stringify(devices));
@@ -21,8 +29,7 @@
         }
         for (const k in dv) {
             for (let i=0; i<dv[k].devices.length; i++) {
-                let hasTerm = dv[k].devices[i].device.filter(e => e.toLowerCase().includes(keyword)).length !== 0 || dv[k].devices[i].boardname.toLowerCase().includes(keyword);
-                if (!hasTerm) {
+                if (!deviceMatches(dv[k].devices[i], keyword)) {
                     dv[k].devices.splice(i, 1);
                     i--;
                 }
