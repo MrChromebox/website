@@ -2337,7 +2337,7 @@
                 "device": [
                     "Acer Chromebook Plus Enterprise 515 (CBE595-2/CBE595-2T)"
                 ],
-                "boardname": "ONMIKNIGHT",
+                "boardname": "OMNIKNIGHT",
                 "baseboard": "brya",
                 "image": "omnigul",
                 "wpMethod": "<a href=\"https://docs.mrchromebox.tech/docs/firmware/wp/disabling.html\" title=\"Firmware Write Protect\">CR50 (SuzyQ, battery)</a>"
@@ -2529,6 +2529,15 @@
                 "boardname": "DIRKS",
                 "baseboard": "nissa",
                 "image": "dirks"
+            },
+            {
+                "device": [
+                    "AOPEN Chromebox Mini 3",
+                    "AOPEN Chromebox Enterprise Mini 3"
+                ],
+                "boardname": "DIRKSON",
+                "baseboard": "nissa",
+                "image": "dirkson"
             },
             {
                 "device": [
@@ -2851,6 +2860,14 @@
                     "Acer Chromebook 511"
                 ],
                 "boardname": "RYNAX",
+                "baseboard": "nissa",
+                "image": "riven"
+            },
+            {
+                "device": [
+                    "Acer Chromebook 511 (C739, C739T, C739-TCO, C739T-TCO)"
+                ],
+                "boardname": "RYNAR",
                 "baseboard": "nissa",
                 "image": "riven"
             },
