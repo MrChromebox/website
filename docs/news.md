@@ -1,6 +1,49 @@
 # Latest Updates
 
 
+## MrChromebox-2612.1 Release
+
+(2026.12.29)
+
+Fixes since the 2612.0 release.
+
+### coreboot Improvements and Fixes
+
+- Added support for dirkson (AOPEN Chromebox Mini 3)
+- Fixed Windows shutting down around 10% battery remaining (#1083)
+- Fixed Windows S3 resume leaving the internal panel off after the lid was closed before sleep (#1087)
+- brya: lid-open now wakes the machine from s2idle (#1071, #1079)
+- volteer: updated display VBTs for Tiger Lake FSP GOP, fixing a blank pre-OS screen on multiple boards (#1081)
+- Improved Windows Modern Standby (S0ix) sleep on Chrome EC devices
+- screebo / kanix / karis: fixed the internal microphone topology
+- Chromeboxes and other Mini PCs no longer load PS/2 keyboard support by default
+- The UEFI payload now uses the PCI resources assigned by coreboot, fixing Hibernate (ACPI S4)
+
+### libgfxinit
+
+- Skylake: fixed Windows S3 resume on Fizz devices (#1088)
+
+### edk2 Payload
+
+- CR50/Ti50 measured boot is now a setup option, and defaults off (#1067)
+- Fixed Linux TPM probing after boot on GSC devices (#1082)
+- Fixed a long ReadyToBoot delay on RELEASE builds with measured boot (#1019)
+- Fixed SD/eMMC init, hot-plug, and OS handoff on Genesys Logic readers
+- Setup shows help for the focused control, and Space activates it like Enter
+- Fixed leftover boot hotkeys interfering with Setup
+- Pinned the payload memory map, so Hibernate (S4) resume sees the same OS-visible layout (#1067)
+
+### ECRW Firmware improvements
+
+- brya: drive PCH wake from the dedicated wake GPIO so lid-open can resume s2idle (#1071, #1079)
+- screebo / kanix / karis: use the negotiated PD version so PD 2.0 USB-C displays can enter DisplayPort (#1086)
+
+### Firmware Utility script improvements
+
+- Custom firmware flash accepts a zip archive and extracts the ROM
+- Added DIRKSON and RYNAR to the device database
+
+
 ## MrChromebox-2612.0 Release
 
 (2026.12.20)
